@@ -6,7 +6,7 @@ At least from me. The rest is up to you. There are lots of places you can go fro
 * Make the game run for a limited time and the return you to the title screen and show your score
 * Award different points for catching a meteorite while jumping
 * Make the meteorites fall at different rates
-* Make the meteorites destroy and ground that they hit
+* Make the meteorites destroy any ground that they hit
 * Make the islands have an effect on scoring
 * Make the islands move
 * Have the fireballs come in at an angle
